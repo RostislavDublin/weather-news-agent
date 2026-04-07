@@ -113,16 +113,16 @@ OPENAI_CHAT_MODEL = "gpt-4o-mini"
 
 ## Deployment to Streamlit Community Cloud
 
-To publish this app independently of the EPAM course repository:
+1. Go to [share.streamlit.io](https://share.streamlit.io) and sign in with GitHub.
+2. Click **Create app**, select repository `RostislavDublin/weather-news-agent`, branch `main`, entry point `app.py`.
+3. In **Advanced settings > Secrets**, add:
 
-1. Create a new public GitHub repository.
-2. Copy all files from this folder (`module-3.4-agents-mcp/`) to the repository root.
-3. Do not include `.env` (contains credentials). All other files including `.env-template` are safe to commit.
-4. Push to GitHub.
-5. Go to [share.streamlit.io](https://share.streamlit.io), connect the repository, set `app.py` as the entry point.
-6. In Settings > Secrets, add `OPENAI_API_KEY` and optionally `OPENAI_CHAT_MODEL`.
+```toml
+OPENAI_API_KEY = "sk-..."
+APP_PASSWORD = "your-password"
+```
 
-The app will start automatically. MCP stdio servers launch as subprocesses inside the Streamlit Cloud container - no additional infrastructure needed.
+4. Click **Deploy**. The app starts automatically. MCP stdio servers launch as subprocesses inside the Streamlit Cloud container - no additional infrastructure needed.
 
 ## Project structure
 
@@ -140,6 +140,4 @@ agent/
 mcp_servers/
   weather/server.py    # FastMCP stdio server - Open-Meteo weather API (3 tools)
   news/server.py       # FastMCP stdio server - HackerNews Algolia API (4 tools)
-img/
-  task-definition.png  # original task screenshot
 ```

@@ -1,10 +1,10 @@
 # Core
-httpx
+httpx>=0.28.1
 python-dotenv
 
 # MCP framework (client + FastMCP server)
-mcp
+mcp>=1.27.0
 
 # Streamlit UI
-streamlit
-plotly
+streamlit>=1.55.0
+plotly>=6.6.0
