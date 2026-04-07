@@ -1,0 +1,10 @@
+# Core
+httpx
+python-dotenv
+
+# MCP framework (client + FastMCP server)
+mcp
+
+# Streamlit UI
+streamlit
+plotly

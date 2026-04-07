@@ -1,0 +1,93 @@
+[
+  {
+    "id": "w1",
+    "question": "What is the current weather in Dublin?",
+    "expected_tool": ["get_current_weather"],
+    "expected_topic": ["weather"],
+    "criteria": "Answer must mention temperature and weather conditions for Dublin."
+  },
+  {
+    "id": "w2",
+    "question": "Give me a 3-day weather forecast for Tokyo.",
+    "expected_tool": ["get_weather_byDateTimeRange"],
+    "expected_topic": ["weather"],
+    "criteria": "Answer must mention daily forecasts (at least max/min temperature or conditions) for Tokyo over multiple days."
+  },
+  {
+    "id": "w3",
+    "question": "Is it raining in London right now?",
+    "expected_tool": ["get_current_weather"],
+    "expected_topic": ["weather"],
+    "criteria": "Answer must state current weather conditions for London and address whether it is raining."
+  },
+  {
+    "id": "w4",
+    "question": "What will the weather be like in Paris this week?",
+    "expected_tool": ["get_weather_byDateTimeRange"],
+    "expected_topic": ["weather"],
+    "criteria": "Answer must provide a multi-day forecast for Paris."
+  },
+  {
+    "id": "w5",
+    "question": "How windy is it in New York today?",
+    "expected_tool": ["get_current_weather"],
+    "expected_topic": ["weather"],
+    "criteria": "Answer must mention the wind speed or wind conditions for New York."
+  },
+  {
+    "id": "n1",
+    "question": "What are the latest AI news stories on HackerNews?",
+    "expected_tool": ["search_stories"],
+    "expected_topic": ["news"],
+    "criteria": "Answer must mention at least one HackerNews story related to AI."
+  },
+  {
+    "id": "n2",
+    "question": "What are people talking about on HackerNews today?",
+    "expected_tool": ["get_stories"],
+    "expected_topic": ["news"],
+    "criteria": "Answer must list or summarize recent HackerNews front-page stories."
+  },
+  {
+    "id": "n3",
+    "question": "Find me HackerNews articles about open source software.",
+    "expected_tool": ["search_stories"],
+    "expected_topic": ["news"],
+    "criteria": "Answer must mention at least one HackerNews story related to open source software."
+  },
+  {
+    "id": "n4",
+    "question": "Are there any recent HackerNews posts about Python?",
+    "expected_tool": ["search_stories"],
+    "expected_topic": ["news"],
+    "criteria": "Answer must address whether Python-related stories appear on HackerNews and mention at least one if found."
+  },
+  {
+    "id": "n5",
+    "question": "Show me the top HackerNews stories right now.",
+    "expected_tool": ["get_stories"],
+    "expected_topic": ["news"],
+    "criteria": "Answer must list or describe multiple recent HackerNews stories."
+  },
+  {
+    "id": "m1",
+    "question": "What is the current weather in Dublin and what are the top HackerNews stories today?",
+    "expected_tool": ["get_current_weather", "get_stories"],
+    "expected_topic": ["weather", "news"],
+    "criteria": "Answer must include current weather conditions for Dublin (temperature and/or description) AND list or summarize at least one HackerNews story."
+  },
+  {
+    "id": "m2",
+    "question": "Should I go cycling in Berlin today, and are there any HackerNews articles about cycling or fitness?",
+    "expected_tool": ["get_current_weather", "search_stories"],
+    "expected_topic": ["weather", "news"],
+    "criteria": "Answer must include current weather or wind conditions for Berlin relevant to outdoor cycling AND reference at least one HackerNews story related to cycling, fitness, or outdoor activity."
+  },
+  {
+    "id": "m3",
+    "question": "Is the air quality safe in Tokyo, and what is the tech community on HackerNews saying about environmental issues?",
+    "expected_tool": ["get_air_quality", "search_stories"],
+    "expected_topic": ["weather", "news"],
+    "criteria": "Answer must include air quality data for Tokyo (AQI or pollutant levels) AND mention at least one HackerNews story about environmental issues, climate, or pollution."
+  }
+]
